@@ -1,0 +1,120 @@
+.container {
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto;
+    padding: 0 20px;
+    color: black;
+    background-color: #eeecec;  
+
+}
+
+.container p {
+    font-family: Arial, Helvetica, sans-serif;
+    font-size: 16px;
+
+}
+header {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Nunito' , sans-serif;
+    color: red;
+    margin: 0 auto;
+    padding: 0 20px;
+    font-size: 30px;
+    -webkit-text-stroke-width: 2px;
+   -webkit-text-stroke-color: yellow;
+    paint-order: stroke fill;
+}
+
+.menu-principal {         
+  display: flex;
+  justify-content: center;
+  list-style: none;       
+  gap: 20px;              
+  padding: 0;             
+  margin: 0;
+  text-align: center;
+  border-radius: 100px;
+  border: 3px solid yellow;
+  
+  background-color: rgba(235, 8, 8, 0.695);
+
+}
+
+.menu-principal ul{
+    display: flex;
+    list-style: none;
+    gap: 30px;
+    padding: 0px;
+    margin: 0;
+}
+
+@media (max-width:768px) {
+    nav ul {
+        flex-direction:column;
+    }
+}
+.menu-principal a {
+  text-decoration: none;  
+  color: #333;          
+  font-weight: bold;
+  border-radius: 6px;
+}
+
+section {
+  padding-bottom: 2rem;
+  margin-bottom: 2rem;
+}
+
+section:not(:last-child) {
+  border-bottom: 5px solid black;
+}
+
+footer {
+    background-color: transparent;
+    color: black;
+   
+    text-align: center;
+    font-family:'Nunito' , sans-serif;
+    border-radius: 20px;
+}
+.botao-link-F{
+    color: #ffffff;
+    background-color: #0066cc;
+    padding: 10px 16px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-family: sans-serif;
+    display: inline-block;
+}
+.botao-link-F:hover {
+    background-color: #004c99;
+
+}
+.botao-link-I {
+    color: white;
+    background: #f09433;
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+    padding: 10px 16px;
+    text-decoration: none;
+    border-radius: 6px;
+    font-family: sans-serif;
+    display: inline-block;
+
+}
+.botao-link-I:hover {
+    background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+
+}
+img {
+    margin: 0 auto;
+    max-width: 100%;
+    display: block;
+}
+
+video{
+    margin: 0 auto;
+    max-width: 100%;
+    display: block;
+}
